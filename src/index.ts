@@ -20,7 +20,7 @@ function getBookInfo(title: string, author: string, year: number): string {
     return `"${title}" by ${author}, published in ${year}.`
 }
 
-const getAvailabilityMessage = (isAvailable: boolean) =>
+const getAvailabilityMessage = (isAvailable: boolean): string =>
     isAvailable ? "The book is available." : "The book is checked out.";
 
 const getFullBookInfo = (book: Book): string => {
